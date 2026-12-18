@@ -1,5 +1,5 @@
 
- // Feature 1: Mobile navigation
+// Feature 1: Mobile navigation
 
 const toggle = document.getElementById("menuToggle");
 const navigation = document.getElementById("navigation");
@@ -25,4 +25,3 @@ filterButtons.forEach(function (button) {
         });
     });
 });
-
