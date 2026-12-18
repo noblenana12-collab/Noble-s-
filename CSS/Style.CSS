@@ -9,7 +9,6 @@ body {
     color: #203e30;
     line-height: 1.6;
 }
-
 header {
     display: flex;
     justify-content: space-between;
@@ -17,13 +16,11 @@ header {
     padding: 18px 8%;
     border-bottom: 1px solid #d9dfd1;
 }
-
 .brand {
     font-family: Georgia, serif;
     font-size: 28px;
     font-weight: bold;
 }
-
 nav {
     display: flex;
     gap: 15px;
@@ -34,18 +31,15 @@ nav a {
     padding: 8px 16px;
     border-radius: 20px;
 }
-
 nav a:hover,
 nav .active {
     background: #dce6d3;
 }
-
 main {
     width: 84%;
     max-width: 1200px;
     margin: auto;
 }
-
 .hero {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -53,7 +47,6 @@ main {
     gap: 40px;
     padding: 60px 0;
 }
-
 .tag {
     color: #526458;
     font-size: 13px;
@@ -65,7 +58,6 @@ h1 {
     line-height: 1.1;
     margin: 15px 0;
 }
-
 h1 em {
     color: #4a7048;
 }
@@ -78,7 +70,6 @@ h2 {
 .hero p {
     font-size: 18px;
 }
-
 .coffee-art {
     display: grid;
     place-items: center;
@@ -99,15 +90,37 @@ button {
     cursor: pointer;
     font-size: 16px;
 }
-
 .button:hover,
 button:hover {
     background: #193d29;
 }
-
 .details {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 15px;
+}
+.details article,
+.menu-grid article {
+    background: #e9eee0;
+    padding: 24px;
+    border: 1px solid #d9dfd1;
+    border-radius: 16px;
+}
+
+.welcome {
+    padding: 40px 0;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 24px 0;
 }
 
