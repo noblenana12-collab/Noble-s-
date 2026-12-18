@@ -28,3 +28,34 @@ nav {
     display: flex;
     gap: 15px;
 }
+nav a {
+    color: #203e30;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+}
+
+nav a:hover,
+nav .active {
+    background: #dce6d3;
+}
+
+main {
+    width: 84%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 0;
+}
+
+.tag {
+    color: #526458;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
