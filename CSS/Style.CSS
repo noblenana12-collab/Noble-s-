@@ -187,3 +187,13 @@ footer {
         grid-template-columns: 1fr;
     }
 
+
+    .hero {
+        padding: 30px 0;
+        gap: 20px;
+    }
+
+    .coffee-art {
+        min-height: 220px;
+    }
+}
