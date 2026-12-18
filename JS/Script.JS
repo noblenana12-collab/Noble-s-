@@ -25,3 +25,34 @@ filterButtons.forEach(function (button) {
         });
     });
 });
+
+// Feature 3: Form validation and local saving
+
+const form = document.getElementById("messageForm");
+
+if (form) {
+    form.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        const name = document.getElementById("name").value.trim();
+        const message = document.getElementById("message").value.trim();
+        const status = document.getElementById("status");
+
+        if (!name || !message) {
+            status.textContent = "Please fill in both fields.";
+            return;
+        }
+
+        try {
+            localStorage.setItem(
+                "cafeMessage",
+                JSON.stringify({ name, message })
+            );
+
+            status.textContent = "Message saved successfully.";
+            form.reset();
+        } catch (error) {
+            status.textContent = "Unable to save the message.";
+        }
+    });
+}
