@@ -124,3 +124,66 @@ button:hover {
     margin: 24px 0;
 }
 
+form {
+    display: grid;
+    gap: 10px;
+    max-width: 500px;
+}
+
+input,
+textarea {
+    padding: 12px;
+    border: 1px solid #a9b7a7;
+    border-radius: 8px;
+    font: inherit;
+}
+
+form button {
+    justify-self: start;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    border-top: 1px solid #d9dfd1;
+}
+
+#menuToggle {
+    display: none;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-wrap: wrap;
+        padding: 15px 5%;
+    }
+
+    main {
+        width: 90%;
+    }
+
+    #menuToggle {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        margin-top: 12px;
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    .hero,
+    .details,
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
